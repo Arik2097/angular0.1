@@ -1,0 +1,4 @@
+<p>posts page from API</p>
+@for (post of posts; track post.id){
+    <p>{{ post.id }} - {{ post.title }} - {{ post.body }}</p>
+}

@@ -1,0 +1,7 @@
+<h2>product page</h2>
+@for (product of products; track product.name){
+    <app-product [productName] = "product.name", [productPrice] = "product.price" (productClick)="selectProduct($event)"></app-product>
+}
+<input [(ngModel)]="newProductName" placeholder="product name">
+<input [(ngModel)]="newProductPrice" placeholder="product name">
+<button (click)="addProduct()">add product</button>

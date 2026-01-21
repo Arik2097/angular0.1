@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <h1>{{ myName }}</h1>
+  <p>age: {{ myAge }}</p>
+  <p>city: {{ city }}</p>
+  <ul>
+    @for (fruit of fruits; track fruit){
+    <li>{{ fruit }}</li>
+    }
+  </ul>
+  @if (isStudent){
+  <p>student</p>
+  }
+  @else {
+  <p>not a student</p>
+  }
+  <button (click)=toggelStudent()>change status</button>
+  <p>count: {{ count }}</p>
+  <button (click)=increment()>add 1</button>
+  <button (click)=decrement()>minus 1</button>
+  
+  <app-hero-count></app-hero-count>
+  <nav>
+    <a routerLink="/heroes">to heroes page</a>
+    <br>
+    <a routerLink="/products">to products page</a>
+    <br>
+    <a routerLink="/tasks">to task page</a>
+    <br>
+    <a routerLink="/shopping">to shopping page</a>
+    <br>
+    <a routerLink="/users">to users page</a>
+    <br>
+    <a routerLink="/posts">to posts page</a>
+  </nav>
+  <router-outlet></router-outlet>
+</body>
+
+</html>

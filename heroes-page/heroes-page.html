@@ -1,0 +1,7 @@
+<h2>hero page!</h2>
+@for (hero of heroes; track hero.name){
+    <app-hero [heroName] = "hero.name", [heroPower] = "hero.power"></app-hero>
+}
+<input [(ngModel)]="newHeroName" placeholder="hero name">
+<input [(ngModel)]="newHeroPower" placeholder="hero power">
+<button (click)="addHero()">add hero</button>

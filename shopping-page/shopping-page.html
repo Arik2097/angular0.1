@@ -1,0 +1,8 @@
+<h2>shopping-page work</h2>
+@for (item of shoppingItem; track item.name){
+    <app-shopping-item [shoppingName]="item.name" [shoppingQuantity]="item.quantity" [shoppingBought]="item.bought" (shoppingClick)="selectShopping($event)"></app-shopping-item>
+}
+<input [(ngModel)]="newShoppingName" placeholder="item name">
+<input [(ngModel)]="newShoppingQuantity" placeholder="item name">
+<input [(ngModel)]="newShoppingBought" placeholder="item name">
+<button (click)="addNewItem()">add new item</button>
